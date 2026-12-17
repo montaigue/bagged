@@ -1,0 +1,120 @@
+[
+ {
+  "id": "starter-reddit-favourites",
+  "title": "r/BritGolf’s favourites",
+  "description": "The courses mentioned most when r/BritGolf was asked for the best courses they’d played (December 2026).",
+  "editorial": true,
+  "courseIds": [
+   "osm-way-116920251",
+   "osm-relation-19802085",
+   "osm-way-115557910",
+   "osm-relation-2833655",
+   "osm-way-78134737",
+   "osm-relation-15410213",
+   "osm-way-1019045811",
+   "osm-way-105929019",
+   "osm-way-636044440",
+   "osm-way-102270514",
+   "osm-way-44698834",
+   "osm-way-32599290",
+   "osm-way-112530297",
+   "osm-way-26236148",
+   "osm-way-1437655719"
+  ]
+ },
+ {
+  "id": "starter-hidden-gems",
+  "title": "Hidden gems",
+  "description": "Brilliant courses that rarely make the headlines.",
+  "editorial": true,
+  "courseIds": [
+   "osm-way-112530297",
+   "osm-way-26236148",
+   "osm-way-248433974",
+   "osm-way-287103361",
+   "osm-way-21782090",
+   "osm-way-1437655719",
+   "osm-way-23883754",
+   "osm-way-32999213",
+   "osm-way-105929019",
+   "osm-way-293588090",
+   "osm-way-49588571"
+  ]
+ },
+ {
+  "id": "starter-best-value",
+  "title": "Best value",
+  "description": "Great golf without the famous-name green fee, based on what golfers told us.",
+  "editorial": true,
+  "courseIds": [
+   "osm-relation-2833655",
+   "osm-way-112530297",
+   "osm-way-26236148",
+   "osm-way-105929019",
+   "osm-way-1437655719",
+   "osm-way-32999213",
+   "osm-way-248433974",
+   "osm-way-116920251"
+  ]
+ },
+ {
+  "id": "starter-most-divisive",
+  "title": "Most divisive",
+  "description": "Courses golfers argue about. Where do you stand?",
+  "editorial": true,
+  "courseIds": [
+   "osm-way-4367849",
+   "uk-trump-international-scotland",
+   "osm-way-44284817",
+   "osm-way-22911115",
+   "osm-way-1459805268"
+  ]
+ },
+ {
+  "id": "starter-continental-dreams",
+  "title": "Continental dream courses",
+  "description": "The great courses of France, Spain and Portugal most of us will only ever dream about.",
+  "editorial": true,
+  "courseIds": [
+   "fr-morfontaine",
+   "fr-les-bordes-old-course",
+   "fr-golf-de-chantilly-vineuil",
+   "fr-le-golf-national-albatros",
+   "fr-golf-de-sperone",
+   "fr-golf-de-biarritz-le-phare",
+   "es-real-club-valderrama",
+   "es-real-club-de-golf-el-saler",
+   "es-finca-cortesin",
+   "es-pga-catalunya-stadium-course",
+   "es-la-reserva-club-sotogrande",
+   "es-club-de-golf-alcanada",
+   "es-real-club-de-golf-sotogrande",
+   "pt-comporta-dunas",
+   "pt-monte-rei-north",
+   "pt-west-cliffs",
+   "pt-oitavos-dunes",
+   "pt-penha-longa-atlantic",
+   "pt-praia-del-rey",
+   "pt-quinta-do-lago-south"
+  ]
+ },
+ {
+  "id": "starter-portugal-best",
+  "title": "Portugal’s best",
+  "description": "The pick of Portugal, from the Algarve to the Silver Coast.",
+  "editorial": true,
+  "courseIds": [
+   "pt-west-cliffs",
+   "pt-monte-rei-north",
+   "pt-comporta-dunas",
+   "pt-oitavos-dunes",
+   "pt-quinta-do-lago-south",
+   "pt-royal-obidos",
+   "pt-praia-del-rey",
+   "pt-penha-longa-atlantic",
+   "pt-troia-golf",
+   "pt-vale-do-lobo-royal",
+   "pt-dom-pedro-victoria"
+  ]
+ }
+]

@@ -1,0 +1,72 @@
+{
+ "uk-st-andrews-old-course": {
+  "full": "data/photos/uk-st-andrews-old-course-1200.jpg",
+  "thumb": "data/photos/uk-st-andrews-old-course-400.jpg",
+  "author": "Richard Webb",
+  "licence": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Andrews_Old_Course_,_14th_Hole_-_geograph.org.uk_-_2405178.jpg"
+ },
+ "uk-royal-county-down": {
+  "full": "data/photos/uk-royal-county-down-1200.jpg",
+  "thumb": "data/photos/uk-royal-county-down-400.jpg",
+  "author": "Eric Jones",
+  "licence": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Royal_County_Down_Golf_-geograph-6057433-by-Eric-Jones.jpg"
+ },
+ "uk-royal-portrush-dunluce-links": {
+  "full": "data/photos/uk-royal-portrush-dunluce-links-1200.jpg",
+  "thumb": "data/photos/uk-royal-portrush-dunluce-links-400.jpg",
+  "author": "The Average Golfer",
+  "licence": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Royal_Portrush_8th_hole.png"
+ },
+ "uk-royal-dornoch-championship-course": {
+  "full": "data/photos/uk-royal-dornoch-championship-course-1200.jpg",
+  "thumb": "data/photos/uk-royal-dornoch-championship-course-400.jpg",
+  "author": "sylvia duckworth",
+  "licence": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Royal_Dornoch_golf_course_-_geograph.org.uk_-_1997929.jpg"
+ },
+ "uk-kingsbarns-golf-links": {
+  "full": "data/photos/uk-kingsbarns-golf-links-1200.jpg",
+  "thumb": "data/photos/uk-kingsbarns-golf-links-400.jpg",
+  "author": "Iain Lowe",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kingsbarns_Golf_Links_2nd_hole_and_coastline.jpg"
+ },
+ "uk-royal-st-georges-golf-club": {
+  "full": "data/photos/uk-royal-st-georges-golf-club-1200.jpg",
+  "thumb": "data/photos/uk-royal-st-georges-golf-club-400.jpg",
+  "author": "Ian Capper",
+  "licence": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_3rd_green,_Royal_St_George%27s_Golf_Course_-_geograph.org.uk_-_893775.jpg"
+ },
+ "uk-royal-porthcawl-golf-club": {
+  "full": "data/photos/uk-royal-porthcawl-golf-club-1200.jpg",
+  "thumb": "data/photos/uk-royal-porthcawl-golf-club-400.jpg",
+  "author": "eswales",
+  "licence": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A_green_at_the_Royal_Porthcawl_Golf_Club_(geograph_4314466).jpg"
+ },
+ "uk-north-berwick-west-links": {
+  "full": "data/photos/uk-north-berwick-west-links-1200.jpg",
+  "thumb": "data/photos/uk-north-berwick-west-links-400.jpg",
+  "author": "Mat Fascione",
+  "licence": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:North_Berwick_West_Links_Golf_Course_-_geograph.org.uk_-_5805960.jpg"
+ },
+ "es-real-club-valderrama": {
+  "full": "data/photos/es-real-club-valderrama-1200.jpg",
+  "thumb": "data/photos/es-real-club-valderrama-400.jpg",
+  "author": "Pablo Herrero",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Real_Club_Valderrama_-_2008_(9).jpg"
+ },
+ "pt-penha-longa-atlantic": {
+  "full": "data/photos/pt-penha-longa-atlantic-1200.jpg",
+  "thumb": "data/photos/pt-penha-longa-atlantic-400.jpg",
+  "author": "lele3100",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:GOLF_DE_PENHA_LONGA_Portugal_(1413021987).jpg"
+ }
+}
